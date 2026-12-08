@@ -1,6 +1,8 @@
 # Streaming e concorrência em IA
 
-No terminal, o streaming permite começar a ler enquanto o modelo ainda escreve. Em um lote de perguntas ou em um chat com várias pessoas, a concorrência permite que uma chamada avance enquanto outra aguarda a API. Os seis exemplos usam Python e Groq para mostrar essas escolhas, com e sem LangChain.
+Desenvolvi este projeto em Python para mostrar quando vale usar streaming, concorrência ou os dois em aplicações de IA. Implementei seis exemplos com a API da Groq, com e sem LangChain, cobrindo três cenários: uma resposta no terminal, um lote de chamadas e um chat com vários usuários.
+
+**Autor:** João Victor F. Braga.
 
 <p align="center">
   <img src="assets/streaming-concorrencia-ia.gif" width="640" alt="Animação de três cenários. O terminal exibe trechos de uma resposta. No lote e no chat, duas chamadas ocupam as vagas e a terceira aguarda.">
