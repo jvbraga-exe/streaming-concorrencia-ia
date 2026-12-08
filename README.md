@@ -74,4 +74,4 @@ Os scripts deste repositório demonstram os comportamentos. Fila de produção, 
 
 ## Publicação no LinkedIn
 
-*Streaming e concorrência em IA: quando usar cada um?* está em preparação. [Perfil de João Victor F. Braga no LinkedIn](https://www.linkedin.com/in/jvf-braga/)
+*Streaming e concorrência em IA: quando usar cada um?* está em preparação. [Meu Perfil no LinkedIn](https://www.linkedin.com/in/jvf-braga/)
